@@ -105,3 +105,12 @@ Pages cannot set `X-Content-Type-Options`, CSP or `X-Frame-Options`, which Entur
 `security.md` requires, and serves a Let's Encrypt certificate rather than a
 Google-managed one. Both are inherent to Pages. Worth clearing alongside the DNS
 request.
+
+## License
+
+The content of this site is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See [LICENSE.txt](LICENSE.txt).
+
+Excluded from that license:
+
+- the Nationale font files in `site/assets/fonts/`, which are licensed to Entur by their foundry;
+- the Entur logo and other Entur trademarks, including `site/assets/img/entur-logo.png`.
